@@ -1,0 +1,13 @@
+RESUME
+======
+
+Personal Information:
+Name: Tharun
+Email: tharun@gmail.com
+Phone: 328423843847
+
+Career Goals:
+- Full Stack Developer (Not Started)
+
+Skills:
+- Java Basics (Beginner)

@@ -1,0 +1,13 @@
+CAREER PROGRESS REPORT
+=====================
+
+Goals Summary:
+- Goal: Full Stack Developer | Deadline: 2028-01-01 | Status: Not Started | Progress: 0%
+
+Goals Statistics:
+Total Goals: 1
+Completed Goals: 0
+Average Progress: 0%
+
+Skills Summary:
+- Skill: Java Basics | Level: Beginner | Evidence: Cisco | Context: Basic problem solving
