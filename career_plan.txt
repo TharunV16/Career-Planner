@@ -1,6 +1,0 @@
-PERSONAL_INFO
-Tharun|tharun@gmail.com|328423843847
-GOALS
-Full Stack Developer|2028-01-01|Not Started|0
-SKILLS
-Java Basics|Beginner|Cisco|Basic problem solving
